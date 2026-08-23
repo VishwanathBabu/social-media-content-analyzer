@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+/*
+ * Switch the `dark:` variant from Tailwind v4's default
+ * `prefers-color-scheme` media query to a `.dark` class on <html>, so the
+ * ThemeToggle component (and the FOUC-prevention script in
+ * app/layout.tsx's <head>) can control it directly.
+ */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-display: var(--font-fraunces);
+}
+
+html {
+  color-scheme: light dark;
+}
+
+body {
+  @apply bg-white text-slate-900 dark:bg-slate-900 dark:text-slate-100;
+  transition:
+    background-color 200ms ease,
+    color 200ms ease;
+}
+
+/* Bold, visible keyboard focus in both themes. */
+:focus-visible {
+  outline: 3px solid #4f46e5; /* indigo-600 */
+  outline-offset: 2px;
+}
+
+.dark :focus-visible {
+  outline-color: #818cf8; /* indigo-400 */
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
