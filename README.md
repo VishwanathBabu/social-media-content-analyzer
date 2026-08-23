@@ -2,16 +2,8 @@
 
 > Upload a screenshot or PDF of a draft social post. Get a structured, platform-aware critique — hook strength, structure, substance, call-to-action, and platform fit — plus a ready-to-publish, audience-tailored rewrite, all scored deterministically.
 
-**Live Demo:** `[ADD DEPLOYED URL HERE]`
-**Repository:** `[ADD GITHUB URL HERE]`
-
-![Next.js](https://img.shields.io/badge/Next.js-16.3.1-black?logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/React-19.2-61DAFB?logo=react&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?logo=tailwindcss&logoColor=white)
-![Google Gemini](https://img.shields.io/badge/Gemini-3.6_Flash-4285F4?logo=googlegemini&logoColor=white)
-![Tesseract.js](https://img.shields.io/badge/Tesseract.js-7.0-critical)
-![Zod](https://img.shields.io/badge/Zod-4.x-3E67B1)
+**Live Demo:** https://social-media-content-analyzer-vert.vercel.app/
+**Repository:** https://github.com/VishwanathBabu/social-media-content-analyzer
 
 ---
 
