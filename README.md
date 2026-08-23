@@ -194,3 +194,22 @@ This is a demo/portfolio-scale deployment: `/api/analyze` currently has **no rat
 - Optionally, request-level cost tracking (token counts) if usage needs to be attributed per user rather than just rate-limited.
 
 No such dependency was added preemptively — it's called out here deliberately rather than bolted on, since introducing infrastructure (Redis, a KV store) without an actual production requirement would be premature complexity for the current scope.
+
+## 9. ScreenShots
+
+### Dashboard
+![Social Media Content Analyzer Dashboard](./screenshots/dashboard.png)
+
+### Extraction Preview
+![Extraction Preview](./screenshots/extraction.png)
+
+### Comparison
+![Comparison between old and new text](./screenshots/comparison.png)
+
+### Optimised Result
+![Optimised Result](./screenshots/optimised_result.png)
+
+### Invalid document
+![Possible Error](./screenshots/error.png)
+
+
