@@ -47,3 +47,13 @@ next-env.d.ts
 
 # packaged output
 social-media-content-analyzer.zip
+
+# Development/AI agent files
+AGENTS.md
+CLAUDE.md
+
+# Local packaging utility
+package-zip.js
+
+# Project archives
+*.zip

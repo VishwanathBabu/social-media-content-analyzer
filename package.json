@@ -7,6 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
+    "package:zip": "node package-zip.js",
     "postinstall": "node scripts/copy-pdf-worker.js"
   },
   "dependencies": {
