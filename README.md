@@ -2,9 +2,9 @@
 
 > Upload a screenshot or PDF of a draft social post. Get a structured, platform-aware critique — hook strength, structure, substance, call-to-action, and platform fit — plus a ready-to-publish, audience-tailored rewrite, all scored deterministically.
 
-**Live Demo:** [Open Live Application](https://social-media-content-analyzer-vert.vercel.app/)
+**Application Link:** [Open Live Application](https://social-media-content-analyzer-vert.vercel.app/)
 
-**Repository:** [View Source Code](https://github.com/VishwanathBabu/social-media-content-analyzer)
+**Repository Link:** [View Source Code](https://github.com/VishwanathBabu/social-media-content-analyzer)
 
 ---
 
